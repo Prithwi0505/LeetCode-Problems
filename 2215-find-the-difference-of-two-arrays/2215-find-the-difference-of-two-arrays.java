@@ -1,5 +1,6 @@
 class Solution {
     public List<List<Integer>> findDifference1(int[] nums1, int[] nums2) {
+        //brute force i-j loop approach 
         List<Integer> lis1 = new ArrayList<>();
         for(int i = 0; i < nums1.length; i++){
             int j;
@@ -24,6 +25,7 @@ class Solution {
         return res;
     }
     public List<List<Integer>> findDifference(int[] nums1, int[] nums2){
+        //HashSet approach
         HashSet<Integer> set1 = new HashSet<>();
         HashSet<Integer> set2 = new HashSet<>();
 
