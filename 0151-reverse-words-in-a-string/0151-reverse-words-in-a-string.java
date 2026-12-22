@@ -1,5 +1,6 @@
 class Solution {
     public String reverseWords1(String s) {
+        //using pointers and arraylist approach
         int n = s.length();
         List<String> list = new ArrayList<>();
 
@@ -23,7 +24,8 @@ class Solution {
         String res = String.join(" ",list);
         return res;
     }
-    public String reverseWords(String s){
+    public String reverseWords2(String s){
+        //methods and in-place string array reversal approach
         String[] words = s.strip().split("\\s+");
         int left = 0;
         int right = words.length-1;
@@ -38,5 +40,24 @@ class Solution {
 
         String res = String.join(" ", words);
         return res;
+    }
+    public String reverseWords(String s){
+        //StringBuilder approach
+        StringBuilder res = new StringBuilder();
+        int i = s.length()-1;
+
+        while(i >= 0){
+            while(i >= 0 && s.charAt(i) == ' '){
+                i--;
+            }
+            if(i < 0) break;
+            int j = i;
+            while(i >=0 && s.charAt(i) != ' '){
+                i--;
+            }
+            if(res.length() > 0) res.append(" ");
+            res.append(s.substring(i+1,j+1));
+        }
+        return res.toString();
     }
 }
