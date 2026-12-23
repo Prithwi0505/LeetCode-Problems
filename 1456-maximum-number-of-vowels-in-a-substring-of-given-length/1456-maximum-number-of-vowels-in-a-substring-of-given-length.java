@@ -1,4 +1,5 @@
 class Solution {
+    //fixed sliding window with a simple vowel character check approach
     public boolean isVowel(char ch){
         return ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u';
     }
