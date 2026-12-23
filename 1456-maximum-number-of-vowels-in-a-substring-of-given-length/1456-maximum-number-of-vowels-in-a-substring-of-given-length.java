@@ -1,18 +1,21 @@
 class Solution {
+    public boolean isVowel(char ch){
+        return ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u';
+    }
     public int maxVowels(String s, int k) {
         int left = 0;
         int right = k-1;
         int maxVowel = Integer.MIN_VALUE;
         int winVowel = 0;
         for(int i = left; i <= right; i++){
-            if("aeiou".indexOf(s.charAt(i)) >= 0) winVowel++;
+            if(isVowel(s.charAt(i))) winVowel++;
         }
         maxVowel = winVowel;
         while(right < s.length()-1){
-            if("aeiou".indexOf(s.charAt(left)) >= 0) winVowel--;
+            if(isVowel(s.charAt(left))) winVowel--;
             left++;
             right++;
-            if("aeiou".indexOf(s.charAt(right)) >= 0) winVowel++;
+            if(isVowel(s.charAt(right))) winVowel++;
             if(winVowel > maxVowel){
                 maxVowel = winVowel;
             }
