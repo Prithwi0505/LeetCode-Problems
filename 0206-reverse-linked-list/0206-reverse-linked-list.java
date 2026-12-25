@@ -29,7 +29,6 @@ class Solution {
             helper = mech;
             mech  = temp;
         }
-        head = helper;
-        return head;
+        return helper;
     }
 }
