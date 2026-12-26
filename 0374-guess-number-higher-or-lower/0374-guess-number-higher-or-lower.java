@@ -12,7 +12,7 @@ public class Solution extends GuessGame {
         int left = 1;
         int right = n;
         while(left <= right){
-            int num = left + (right - left) / 2;
+            int num = left + ((right - left) / 2);
             int res = guess(num);
             if(res == 0) return num;
             else if(res == -1) right = num-1;
