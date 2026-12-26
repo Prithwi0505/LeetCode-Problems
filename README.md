@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0035-search-insert-position) |
 | [0287-find-the-duplicate-number](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0287-find-the-duplicate-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0374-guess-number-higher-or-lower) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Simulation
 |  |
@@ -289,4 +290,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0206-reverse-linked-list) |
 | [0394-decode-string](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0394-decode-string) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
