@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0287-find-the-duplicate-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0334-increasing-triplet-subsequence) |
 | [0414-third-maximum-number](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0414-third-maximum-number) |
 | [0457-circular-array-loop](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0457-circular-array-loop) |
 | [0605-can-place-flowers](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0605-can-place-flowers) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0948-bag-of-tokens) |
@@ -299,4 +301,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0374-guess-number-higher-or-lower) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
