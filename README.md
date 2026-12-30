@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0733-flood-fill) |
+| [0735-asteroid-collision](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0735-asteroid-collision) |
 | [0881-boats-to-save-people](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0948-bag-of-tokens) |
 | [0957-prison-cells-after-n-days](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0957-prison-cells-after-n-days) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0394-decode-string) |
+| [0735-asteroid-collision](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0735-asteroid-collision) |
 | [1124-longest-well-performing-interval](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/1124-longest-well-performing-interval) |
 | [2390-removing-stars-from-a-string](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0735-asteroid-collision) |
 | [1260-shift-2d-grid](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/1260-shift-2d-grid) |
 | [2390-removing-stars-from-a-string](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
