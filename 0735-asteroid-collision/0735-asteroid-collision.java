@@ -20,11 +20,11 @@ class Solution {
             }
             if(!exploded) st.push(asteroids[i]);
         }
-        ArrayList<Integer> res = new ArrayList<>();
+        List<Integer> res = new ArrayList<>();
         while(st.size() > 0){
             res.add(st.pop());
         }
-        Collections.reverse(res);
+        res = res.reversed();
         return res.stream().mapToInt(i -> i).toArray();
     }
 }
