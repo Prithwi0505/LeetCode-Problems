@@ -185,11 +185,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0901-online-stock-span) |
 | [1124-longest-well-performing-interval](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/1124-longest-well-performing-interval) |
 | [2390-removing-stars-from-a-string](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0901-online-stock-span) |
 | [1124-longest-well-performing-interval](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/1124-longest-well-performing-interval) |
 ## Prefix Sum
 |  |
@@ -309,4 +311,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0334-increasing-triplet-subsequence) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Prithwi0505/LeetCode-Problems/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
